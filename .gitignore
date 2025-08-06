@@ -1,0 +1,18 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Data files
+data/
+
+# Output files
+outputs/
+figures/
+reports/
+
+# Models
+models/
+
+# Notebook checkpoints
+.ipynb_checkpoints
